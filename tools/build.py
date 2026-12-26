@@ -57,8 +57,8 @@ def prepare(name, config):
     if not asset or asset["browser_download_url"] != package_url:
         raise ValueError("Expected ZIP missing from stable release")
 
-    if repo == "jd_learn" and version == "1.0.0":
-        # Immutable legacy release: this exact feed was verified at publication.
+    if repo == "jd_learn" and version == "1.0.0" and release["id"] == 498684823 and "jdlearn.xml" not in assets:
+        # Exact original release only: this public feed was verified at publication.
         xml = (ROOT / "seed" / name).read_bytes()
         if hashlib.sha256(xml).hexdigest() != "474c7b04e20240e8425a4b73de274f78866a512699e9a242a7cecd69245af212":
             raise ValueError("Legacy feed digest mismatch")
