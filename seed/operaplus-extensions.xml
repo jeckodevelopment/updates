@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<updates>
+  <update>
+    <name>Opera+ Extensions</name>
+    <description>Opera+ editorial extensions for Joomla 6</description>
+    <element>pkg_operaplus</element>
+    <type>package</type>
+    <client>site</client>
+    <version>2.5.0</version>
+    <sha256>ac55fa622129fbace944b6ba8498d0b70df82d61548a8ad01b3b25f88b398e82</sha256>
+    <downloads>
+      <downloadurl type="full" format="zip">https://github.com/jeckodevelopment/operaplus-extensions/releases/download/v2.5.0/pkg_operaplus-2.5.0.zip</downloadurl>
+    </downloads>
+    <targetplatform name="joomla" version="6\..*" />
+    <php_minimum>8.3.0</php_minimum>
+    <tags>
+      <tag>stable</tag>
+    </tags>
+  </update>
+</updates>
